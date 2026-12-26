@@ -1,0 +1,15 @@
+#EXTM3U
+# FIRDAUS TV - Personal IPTV playlist
+# Replace placeholders with stream URLs you are authorized to access.
+
+#EXTINF:-1 tvg-id="firdaus.tv1" tvg-name="TV 1" tvg-logo="https://example.com/logos/tv1.png" group-title="MALAYSIA",TV 1
+STREAM_URL_TV1
+
+#EXTINF:-1 tvg-id="firdaus.tv2" tvg-name="TV 2" tvg-logo="https://example.com/logos/tv2.png" group-title="MALAYSIA",TV 2
+STREAM_URL_TV2
+
+#EXTINF:-1 tvg-id="firdaus.sukan" tvg-name="Sukan" tvg-logo="https://example.com/logos/sukan.png" group-title="SPORTS",Sukan
+STREAM_URL_SUKAN
+
+#EXTINF:-1 tvg-id="firdaus.news" tvg-name="News" tvg-logo="https://example.com/logos/news.png" group-title="NEWS",News
+STREAM_URL_NEWS
