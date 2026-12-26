@@ -1,16 +1,7 @@
-# FIRDAUS TV
+FIRDAUS TV V2 - starter structure
 
-Personal M3U playlist starter for OTT Navigator.
-
-## Files
-- `FIRDAUS_TV.m3u`: channel playlist
-- `epg.xml`: XMLTV EPG starter structure
-
-## Before using
-1. Replace every `STREAM_URL_...` with a direct stream URL you are authorized to access.
-2. Replace each `https://example.com/logos/...` with a publicly reachable logo image URL.
-3. Add accurate EPG channel IDs and programme schedules to `epg.xml`, or use an authorized XMLTV EPG provider.
-4. Keep each M3U `tvg-id` identical to the corresponding XMLTV `<channel id>`.
-
-The sample EPG entry is only a structural example, not a real programme schedule.
-Do not put subscription credentials, DRM keys, cookies, or private tokens in a public GitHub repository.
+Contains 8 requested categories: MALAYSIA, SPORTS, NEWS, MOVIES, DOCUMENTARY, KIDS, INTERNATIONAL, RADIO.
+This is NOT a ready-to-watch playlist. Every STREAM_URL_* line is a placeholder and must be replaced with a direct stream URL that you are authorized to use.
+The EPG XML contains channel IDs only; no real programme schedule is included. Use an authorized XMLTV EPG feed/data source and ensure its channel IDs match tvg-id values.
+RTM's official RTMKlik provides its own TV, radio and TV guide service. Its public information does not establish that RTM's streams are reusable as direct M3U URLs in third-party players.
+Do not publish protected subscription links, passwords, cookies, DRM keys or private tokens in a public GitHub repository.

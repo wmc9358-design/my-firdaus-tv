@@ -1,21 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="FIRDAUS TV">
-  <!-- Sample EPG structure only. Replace programme times/titles with accurate schedule data. -->
-  <channel id="firdaus.tv1">
-    <display-name>TV 1</display-name>
-  </channel>
-  <channel id="firdaus.tv2">
-    <display-name>TV 2</display-name>
-  </channel>
-  <channel id="firdaus.sukan">
-    <display-name>Sukan</display-name>
-  </channel>
-  <channel id="firdaus.news">
-    <display-name>News</display-name>
-  </channel>
-
-  <!-- Times use XMLTV format: YYYYMMDDHHMMSS +0000. Example placeholder programme. -->
-  <programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="firdaus.tv1">
-    <title>Contoh Jadual - Gantikan dengan jadual sebenar</title>
-  </programme>
+  <channel id="rtm.tv1"><display-name>RTM TV1</display-name></channel>
+  <channel id="rtm.tv2"><display-name>RTM TV2</display-name></channel>
+  <channel id="rtm.tvokey"><display-name>TV Okey</display-name></channel>
+  <channel id="rtm.berita"><display-name>Berita RTM</display-name></channel>
+  <channel id="rtm.sukan"><display-name>Sukan RTM</display-name></channel>
+  <channel id="bernama.tv"><display-name>BERNAMA TV</display-name></channel>
+  <channel id="aljazeera.english"><display-name>Al Jazeera English</display-name></channel>
+  <channel id="dw.english"><display-name>DW English</display-name></channel>
+  <channel id="movies.official1"><display-name>Movies Channel (licensed source)</display-name></channel>
+  <channel id="doc.official1"><display-name>Documentary Channel (licensed source)</display-name></channel>
+  <channel id="kids.official1"><display-name>Kids Channel (licensed source)</display-name></channel>
+  <channel id="radio.nasionalfm"><display-name>NASIONALfm</display-name></channel>
+  <channel id="radio.traxxfm"><display-name>TRAXXfm</display-name></channel>
+  <!-- Channel mapping only. No programme schedule included yet. -->
 </tv>
