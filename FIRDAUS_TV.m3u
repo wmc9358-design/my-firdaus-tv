@@ -1,15 +1,43 @@
-#EXTM3U
-# FIRDAUS TV - Personal IPTV playlist
-# Replace placeholders with stream URLs you are authorized to access.
+#EXTM3U x-tvg-url="epg.xml"
+# FIRDAUS TV - structure only; NOT READY TO PLAY until direct authorized stream URLs are added.
+# Replace every STREAM_URL placeholder. Replace logos/... with raw GitHub logo URLs after uploading logo files.
+# Do not add subscription credentials, DRM keys, cookies, or private tokens.
 
-#EXTINF:-1 tvg-id="firdaus.tv1" tvg-name="TV 1" tvg-logo="https://example.com/logos/tv1.png" group-title="MALAYSIA",TV 1
-STREAM_URL_TV1
+#EXTINF:-1 tvg-id="rtm.tv1" tvg-name="RTM TV1" tvg-logo="logos/rtm-tv1.png" group-title="MALAYSIA",RTM TV1
+STREAM_URL_RTM_TV1
 
-#EXTINF:-1 tvg-id="firdaus.tv2" tvg-name="TV 2" tvg-logo="https://example.com/logos/tv2.png" group-title="MALAYSIA",TV 2
-STREAM_URL_TV2
+#EXTINF:-1 tvg-id="rtm.tv2" tvg-name="RTM TV2" tvg-logo="logos/rtm-tv2.png" group-title="MALAYSIA",RTM TV2
+STREAM_URL_RTM_TV2
 
-#EXTINF:-1 tvg-id="firdaus.sukan" tvg-name="Sukan" tvg-logo="https://example.com/logos/sukan.png" group-title="SPORTS",Sukan
-STREAM_URL_SUKAN
+#EXTINF:-1 tvg-id="rtm.tvokey" tvg-name="TV Okey" tvg-logo="logos/tv-okey.png" group-title="MALAYSIA",TV Okey
+STREAM_URL_RTM_TVOKEY
 
-#EXTINF:-1 tvg-id="firdaus.news" tvg-name="News" tvg-logo="https://example.com/logos/news.png" group-title="NEWS",News
-STREAM_URL_NEWS
+#EXTINF:-1 tvg-id="rtm.berita" tvg-name="Berita RTM" tvg-logo="logos/berita-rtm.png" group-title="NEWS",Berita RTM
+STREAM_URL_RTM_BERITA
+
+#EXTINF:-1 tvg-id="rtm.sukan" tvg-name="Sukan RTM" tvg-logo="logos/sukan-rtm.png" group-title="SPORTS",Sukan RTM
+STREAM_URL_RTM_SUKAN
+
+#EXTINF:-1 tvg-id="bernama.tv" tvg-name="BERNAMA TV" tvg-logo="logos/bernama-tv.png" group-title="NEWS",BERNAMA TV
+STREAM_URL_BERNAMA_TV
+
+#EXTINF:-1 tvg-id="aljazeera.english" tvg-name="Al Jazeera English" tvg-logo="logos/aljazeera-english.png" group-title="INTERNATIONAL",Al Jazeera English
+STREAM_URL_ALJAZEERA_ENGLISH
+
+#EXTINF:-1 tvg-id="dw.english" tvg-name="DW English" tvg-logo="logos/dw-english.png" group-title="INTERNATIONAL",DW English
+STREAM_URL_DW_ENGLISH
+
+#EXTINF:-1 tvg-id="movies.official1" tvg-name="Movies Channel (licensed source)" tvg-logo="logos/movies.png" group-title="MOVIES",Movies Channel (licensed source)
+STREAM_URL_MOVIES_OFFICIAL1
+
+#EXTINF:-1 tvg-id="doc.official1" tvg-name="Documentary Channel (licensed source)" tvg-logo="logos/documentary.png" group-title="DOCUMENTARY",Documentary Channel (licensed source)
+STREAM_URL_DOC_OFFICIAL1
+
+#EXTINF:-1 tvg-id="kids.official1" tvg-name="Kids Channel (licensed source)" tvg-logo="logos/kids.png" group-title="KIDS",Kids Channel (licensed source)
+STREAM_URL_KIDS_OFFICIAL1
+
+#EXTINF:-1 tvg-id="radio.nasionalfm" tvg-name="NASIONALfm" tvg-logo="logos/nasionalfm.png" group-title="RADIO",NASIONALfm
+STREAM_URL_RADIO_NASIONALFM
+
+#EXTINF:-1 tvg-id="radio.traxxfm" tvg-name="TRAXXfm" tvg-logo="logos/traxxfm.png" group-title="RADIO",TRAXXfm
+STREAM_URL_RADIO_TRAXXFM
